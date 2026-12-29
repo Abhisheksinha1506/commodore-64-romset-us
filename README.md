@@ -2,8 +2,29 @@
 
 This repository contains a comprehensive collection of Commodore 64 ROM images, cartridges, and disk images from the USA and Europe regions. The collection includes games, utilities, programming languages, BIOS/firmware files, and productivity software for the Commodore 64 computer system.
 
-
 ![commodore-64-romset-us Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (Source)"]
+        UI["Root Entry"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["Expert, The (USA, Europe) (Program), Calc Result - The Spread Sh"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Overview
 
@@ -513,120 +534,4 @@ Commodore 64 system BIOS and disk drive firmware ROMs.
 #### Word Processors
 
 | File Name | Size | Type |
-|-----------|------|------|
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program).crt | 8KB | crt |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert).t64 | 89KB | t64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Euc29).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Ex32).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Ex32u).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert21).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert27).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert29).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert32).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Utility).d64 | 170KB | d64 |
-| Write Now! 64 (USA, Europe) (Program).crt | 16KB | crt |
-
-#### Graphics/Drawing
-
-| File Name | Size | Type |
-|-----------|------|------|
-| Delta Drawing (USA, Europe) (Program).crt | 16KB | crt |
-| Designer's Pencil, The (USA, Europe) (Program).crt | 16KB | crt |
-| Paint Brush (USA, Europe).crt | 16KB | crt |
-| Super Sketch (USA, Europe).crt | 8KB | crt |
-
-#### Other Productivity
-
-| File Name | Size | Type |
-|-----------|------|------|
-| Magic Formel (USA, Europe) (v1.2) (Program).crt | 64KB | crt |
-| Magic Voice (USA, Europe) (Program).bin | 16KB | bin |
-
-### Educational Software
-
-| File Name | Size | Type |
-|-----------|------|------|
-| Alphabet Zoo (USA, Europe).crt | 16KB | crt |
-| Big Bird's Funhouse (USA, Europe).crt | 16KB | crt |
-| Big Bird's Special Delivery (USA, Europe).crt | 16KB | crt |
-| Ernie's Magic Shapes (USA, Europe).crt | 16KB | crt |
-| Fraction Fever (USA, Europe).crt | 8KB | crt |
-| Hop Along Counting (USA, Europe).crt | 8KB | crt |
-| Human Skeleton Tutorial (USA).crt | 8KB | crt |
-| Kids on Keys (USA, Europe).crt | 8KB | crt |
-| Kindercomp (USA, Europe).crt | 8KB | crt |
-| Learning with Leeper (USA, Europe).crt | 16KB | crt |
-| Math Mileage (USA, Europe).crt | 16KB | crt |
-| Number Nabber, Shape Grabber (USA, Europe).crt | 8KB | crt |
-| Number Tumblers (USA, Europe).crt | 8KB | crt |
-| Sea Speller (USA, Europe).crt | 8KB | crt |
-| Sesame Street - Letter-Go-Round (USA, Europe).crt | 16KB | crt |
-| States and Capitals Tutorial (USA).crt | 8KB | crt |
-| Tooth Invaders (USA, Europe).crt | 16KB | crt |
-| Utah Counties Tutorial (USA).crt | 8KB | crt |
-| Visible Solar System, The (USA, Europe) (MAX).crt | 8KB | crt |
-
-### Multi-Game Cartridges
-
-| File Name | Size | Type | Games Included |
-|-----------|------|------|----------------|
-| Colossus Chess + Silicon Syborgs + International Football (USA, Europe) (Super Games).crt | 64KB | crt | 3 games |
-| Frogger + River Raid + Activision Decathlon, The + Beamrider (USA, Europe) (Arcade Classic Pak).crt | 64KB | crt | 4 games |
-| Professional Skateboard Simulator + Fast Food + Pro Tennis Simulator (USA, Europe) (Fun Play).crt | 128KB | crt | 3 games |
-| Tenpins + Meteor Runner + Vortex (USA, Europe) (Megafun).crt | 32KB | crt | 3 games |
-
-### Binary Files
-
-| File Name | Size | Type |
-|-----------|------|------|
-| IEEE-488 (USA, Europe) (Program).bin | 4KB | bin |
-| Capture 2 (USA, Europe) (Program).bin | 8KB | bin |
-| Express Cartridge (USA, Europe) (Program).bin | 32KB | bin |
-| Magic Voice (USA, Europe) (Program).bin | 16KB | bin |
-| Super Explode 5 (USA, Europe) (Program).bin | 16KB | bin |
-| Videomate (USA, Europe) (Program).bin | 16KB | bin |
-
-### Disk Images
-
-| File Name | Size | Type |
-|-----------|------|------|
-| COMAL 80 (USA, Europe) (Program)/COMAL 80 (USA, Europe) (Program).d64 | 170KB | d64 |
-| Calc Result - The Spread Sheet - Advanced (USA, Europe) (Program)/Calc Result - The Spread Sheet - Advanced (USA, Europe) (Program).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Euc29).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Ex32).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Ex32u).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert21).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert27).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert29).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert32).d64 | 170KB | d64 |
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Utility).d64 | 170KB | d64 |
-| Viking Raider (USA, Europe)/Viking Raider (USA, Europe).d64 | 170KB | d64 |
-
-### Tape Images
-
-| File Name | Size | Type |
-|-----------|------|------|
-| Expert, The (USA, Europe) (Program)/Expert, The (USA, Europe) (Program) (Expert).t64 | 89KB | t64 |
-
-## Summary Statistics
-
-- **Total Files**: 300
-- **BIOS/Firmware**: 27 files
-- **Game Cartridges**: ~150 files
-- **Utility Cartridges**: ~30 files
-- **Programming Languages**: 6 files
-- **Productivity Software**: ~20 files
-- **Educational Software**: 18 files
-- **Multi-Game Cartridges**: 4 files
-- **Binary Files**: 6 files
-- **Disk Images**: 11 files
-- **Tape Images**: 1 file
-
-## Notes
-
-- All files are from USA, Europe, or World (Japan) regions
-- File sizes include cartridge headers where applicable
-- Some cartridges have multiple versions (e.g., Final Cartridge III has 4 versions)
-- BIOS files are organized by hardware revision
-- Disk images (.d64) contain complete disk contents with directory structure
-- This collection is intended for use with Commodore 64 emulators only
+|-----------|------|----
