@@ -2,6 +2,9 @@
 
 This repository contains a comprehensive collection of Commodore 64 ROM images, cartridges, and disk images from the USA and Europe regions. The collection includes games, utilities, programming languages, BIOS/firmware files, and productivity software for the Commodore 64 computer system.
 
+
+![commodore-64-romset-us Architecture](docs/architecture.svg)
+
 ## Overview
 
 - **Total Files**: 300 ROM/cartridge/disk images
