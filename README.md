@@ -3,29 +3,7 @@
 This repository contains a comprehensive collection of Commodore 64 ROM images, cartridges, and disk images from the USA and Europe regions. The collection includes games, utilities, programming languages, BIOS/firmware files, and productivity software for the Commodore 64 computer system.
 
 
-![commodore-64-romset-us Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (Source)"]
-        UI["Root Entry"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["Expert, The (USA, Europe) (Program), Calc Result - The Spread Sh"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Folder map of commodore-64-romset-us](docs/folder-map.svg)
 
 ## Overview
 
